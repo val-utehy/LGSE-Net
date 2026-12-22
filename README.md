@@ -31,8 +31,8 @@ conda activate LGSE-Net
 ### Step 2: Clone the repository
 
 ```bash
-git clone https://github.com/val-utehy/QA.git
-cd QA
+git clone https://github.com/val-utehy/LGSE-Net.git
+cd LGSE-Net
 ```
 
 > [!NOTE]
