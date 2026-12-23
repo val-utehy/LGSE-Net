@@ -2,7 +2,7 @@
 
 # LGSE-Net
 
-#### LSE-Net: Luminance-Guided Saliency Estimation Network for Person Detection in Blurred Scenes
+### LSE-Net: Luminance-Guided Saliency Estimation Network for Person Detection in Blurred Scenes
 <p align="center">
   <img src="images/Fig1.jpg" width="85%"><br>
   <sub><b>Figure 1.</b> Overall architecture of LSE-Net</sub>
