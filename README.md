@@ -146,7 +146,8 @@ python tools/visualize_datasets.py \
 
 # Training
 
-Edit [`configs/train_config.py`](configs/train_config.py) before training. The main settings are:
+Train script will be updated soon.
+<!-- Edit [`configs/train_config.py`](configs/train_config.py) before training. The main settings are:
 
 | Setting | Description |
 |---|---|
@@ -172,7 +173,7 @@ CUDA_VISIBLE_DEVICES=0,1 accelerate launch main.py    # 2 GPUs
 | `--accumulate-steps` | `1` | Gradient accumulation steps |
 | `--seed` | `None` | Random seed |
 | `--use-deterministic-algorithms` | Disabled | Use deterministic algorithms |
-| `--dynamo-backend` | `no` | torch dynamo backend |
+| `--dynamo-backend` | `no` | torch dynamo backend | -->
 
 ---
 
